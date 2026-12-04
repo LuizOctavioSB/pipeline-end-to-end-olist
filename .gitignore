@@ -1,0 +1,23 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache Python e checkpoints do Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Dados brutos e camadas geradas pelo pipeline
+data/01_landing/*.csv
+data/02_raw/*.parquet
+data/03_trusted/*.parquet
+data/04_refined/*.parquet
+
+# Modelos serializados
+models/*.pkl
+models/*.joblib
+
+# Arquivos de sistema / OneDrive
+Thumbs.db
+desktop.ini
+.DS_Store
