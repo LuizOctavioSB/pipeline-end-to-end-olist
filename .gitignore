@@ -1,23 +1,20 @@
 # Ambiente virtual
 .venv/
-venv/
 
-# Cache Python e checkpoints do Jupyter
+# Cache do Python e checkpoints do Jupyter
 __pycache__/
-*.py[cod]
 .ipynb_checkpoints/
 
-# Dados brutos e camadas geradas pelo pipeline
-data/01_landing/*.csv
-data/02_raw/*.parquet
-data/03_trusted/*.parquet
-data/04_refined/*.parquet
+# Credenciais do Kaggle
+kaggle.json
+.env
 
-# Modelos serializados
-models/*.pkl
-models/*.joblib
+# Dados: so a estrutura de pastas (.gitkeep) e o MANIFEST da Landing vao para o Git
+data/*/*
+!data/*/.gitkeep
+!data/01_landing/MANIFEST.json
 
-# Arquivos de sistema / OneDrive
+# Editor e sistema operacional
+.vscode/
 Thumbs.db
 desktop.ini
-.DS_Store
