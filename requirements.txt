@@ -1,0 +1,11 @@
+# Ambiente do TCC - Python 3.11.9
+# Instalar com (com o .venv ativo):
+#   python -m pip install -r requirements.txt
+pandas==3.1.1
+numpy==2.4.4
+scikit-learn==1.9.0
+duckdb>=1.1
+pyarrow>=17.0
+matplotlib>=3.9
+kagglehub>=0.3
+ipykernel>=6.29
